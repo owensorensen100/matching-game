@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matching Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Matching Game</h1>
+      <p>Flip two cards at a time and find every pair.</p>
+    </header>
+
+    <div class="controls">
+      <label>Size
+        <select id="difficulty">
+          <option value="easy">Easy (6 pairs)</option>
+          <option value="medium" selected>Medium (8 pairs)</option>
+          <option value="hard">Hard (12 pairs)</option>
+        </select>
+      </label>
+      <button id="restart" type="button">New game</button>
+    </div>
+
+    <dl class="stats">
+      <div><dt>Moves</dt><dd id="moves">0</dd></div>
+      <div><dt>Time</dt><dd id="time">0:00</dd></div>
+      <div><dt>Pairs</dt><dd id="pairs">0/8</dd></div>
+      <div><dt>Best</dt><dd id="best">–</dd></div>
+    </dl>
+
+    <div id="board" class="board"></div>
+    <p id="status" class="status" role="status"></p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

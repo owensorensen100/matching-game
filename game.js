@@ -42,7 +42,7 @@ function updateStats() {
   $("time").textContent = formatTime(seconds);
   $("pairs").textContent = `${matched}/${PAIRS[difficulty.value]}`;
   const best = loadBest();
-  $("best").textContent = best ? `${best} moves` : "–";
+  $("best").textContent = best ?? "–";
 }
 
 function labelCard(card) {
